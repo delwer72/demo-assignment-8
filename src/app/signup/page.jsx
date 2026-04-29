@@ -1,0 +1,31 @@
+export default function SignUpPage () {
+  const onSubmit= async (e) =>  {
+    e.preventDefault();
+
+    const name = e.target.name.value;
+    const image = e.target.image.value;
+    const email = e.target.email.value;
+    const password = e.target.password.value;
+  }
+
+    return (
+       <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+  <legend className="fieldset-legend">Sign Up</legend>
+
+  <label className="label">Name</label>
+  <input type="text" className="input" placeholder="Name" />
+
+  <label className="label">Image URL</label>
+  <input type="text" className="input" placeholder="Image URL" />
+
+  <label className="label">Email</label>
+  <input type="email" className="input" placeholder="Email" />
+
+
+  <label className="label">Password</label>
+  <input type="password" className="input" placeholder="Password" />
+
+  <button className="btn btn-neutral mt-4">Sign UP</button>
+</fieldset>
+    )
+}
